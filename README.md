@@ -83,3 +83,15 @@ To learn more about Next.js, take a look at the following resources:
 - [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+
+## Security Policy
+
+We take security seriously. If you discover a vulnerability, please report it responsibly.
+
+### Reporting a Vulnerability
+- Email: security@example.com
+- Include: description, steps to reproduce, potential impact, suggested fix
+- Allow up to 90 days before public disclosure
+
+See [SECURITY.md](SECURITY.md) for our full policy.
